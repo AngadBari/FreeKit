@@ -1,0 +1,31 @@
+body{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+::-webkit-scrollbar {
+  display: none;
+}
+
+
+
+@font-face {
+  font-family: Marker;
+  src: url("../src/assets/fonts/PermanentMarker-Regular.ttf");
+
+  
+}
+
+@font-face {
+  
+  font-family: Love;
+  src: url("../src/assets/fonts/LoveLight-Regular.ttf");
+}
+@import "tailwindcss";
+
+@theme{
+  --font-marker:Marker,"sans-serif";
+  --font-love:Love,"sans-serif";
+  
+}
