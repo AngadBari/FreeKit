@@ -51,7 +51,11 @@ const Category = () => {
 
   return (
     <div id="category" className="min-h-screen text-white py-20 relative z-10">
-      <div className="flex justify-center gap-4 flex-wrap m-8">
+      <div
+        className="flex justify-center gap-4 flex-wrap m-8 sm:grid-cols-2 
+  md:grid-cols-3 
+  lg:grid-cols-4 "
+      >
         {filters.map((item, idx) => (
           <FilterButton
             key={idx}
