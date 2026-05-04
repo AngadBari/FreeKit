@@ -23,7 +23,9 @@ const Hero = () => {
         <div className="mt-20 flex items-center justify-center gap-10 ">
           <Button lable="Contribute Here" icon={BsGithub} />
           <a href="#category">
-            <Button lable="Explore FreeKit" />
+            <a href="https://github.com/AngadBari/FreeKit">
+              <Button lable="Explore FreeKit" />
+            </a>
           </a>
         </div>
       </div>
