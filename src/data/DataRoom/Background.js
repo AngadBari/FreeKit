@@ -8,15 +8,16 @@ export const Backgrounds = [
     category: "Backgrounds",
   },
 
-  {
+    {
     id: 2,
-    name: "CSS Background Patterns",
+    name: "Pattern Craft",
     imgLink:
-      "https://res.cloudinary.com/cosmocloudinary/image/upload/freesets/backgrounds/csspatterns",
-    pageLink: "https://www.magicpattern.design/tools/css-backgrounds",
+      "https://res.cloudinary.com/cosmocloudinary/image/upload/freesets/backgrounds/patterncraft",
+    pageLink: "https://patterncraft.fun",
     category: "Backgrounds",
     featured: true,
   },
+
 
   {
     id: 3,
@@ -296,13 +297,14 @@ export const Backgrounds = [
 
   {
     id: 33,
-    name: "Pattern Craft",
+    name: "CSS Background Patterns",
     imgLink:
-      "https://res.cloudinary.com/cosmocloudinary/image/upload/freesets/backgrounds/patterncraft",
-    pageLink: "https://patterncraft.fun",
+      "https://res.cloudinary.com/cosmocloudinary/image/upload/freesets/backgrounds/csspatterns",
+    pageLink: "https://www.magicpattern.design/tools/css-backgrounds",
     category: "Backgrounds",
     featured: true,
   },
+
 
   {
     id: 34,
