@@ -21,11 +21,11 @@ const Hero = () => {
         </div>
 
         <div className="mt-20 flex items-center justify-center gap-10 ">
-          <Button lable="Contribute Here" icon={BsGithub} />
+          <a href="https://github.com/AngadBari/FreeKit">
+            <Button lable="Contribute Here" icon={BsGithub} />
+          </a>
           <a href="#category">
-            <a href="https://github.com/AngadBari/FreeKit">
-              <Button lable="Explore FreeKit" />
-            </a>
+            <Button lable="Explore FreeKit" />
           </a>
         </div>
       </div>
