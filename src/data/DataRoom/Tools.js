@@ -212,6 +212,13 @@ export const Tools=[
     "category": "Tools"
   },
   {
+    "id": 31,
+    "name": "LobbyClip Photo Layout (video paid)",
+    "imgLink": "https://www.lobbyclip.com/images/lobbyclip-logo.webp",
+    "pageLink": "https://www.lobbyclip.com/",
+    "category": "Tools"
+  },
+  {
     "id": 30,
     "name": "Shape Dividers",
     "imgLink": "https://res.cloudinary.com/cosmocloudinary/image/upload/freesets/tools/shape-dividers",
